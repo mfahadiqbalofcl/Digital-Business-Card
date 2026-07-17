@@ -1,6 +1,6 @@
 # Digital Business Card (vCard)
 
-A lightweight, single-page digital business card — a self-contained "tap to view" profile with a one-click **Download vCard** button, dark/light toggle, and social links. Built as a static site, no backend or build step required to deploy.
+A single-page digital business card: a self-contained "tap to view" profile with a one-click Download vCard button, dark/light toggle, and social links. Built as a static site, with no backend or build step required to deploy.
 
 Live demo: https://mfahadiqbalofcl.github.io/Digital-Business-Card/
 
@@ -10,19 +10,19 @@ Live demo: https://mfahadiqbalofcl.github.io/Digital-Business-Card/
 
 - Clean, responsive card layout that works on mobile and desktop
 - Light/dark mode toggle
-- One-click **Add to Contact** — downloads a standard `.vcf` (vCard 3.0) the visitor can import into their phone's contacts
+- One-click Add to Contact: downloads a standard `.vcf` (vCard 3.0) the visitor can import into their phone's contacts
 - Social links (LinkedIn, GitHub, Instagram, X/Twitter, Telegram, personal site)
 - Animated preloader
 - SEO + Open Graph / Twitter Card meta tags
 
-## Tech Stack
+## Tech stack
 
 - HTML5
 - SASS/SCSS compiled to CSS (`assets/css/sass/`)
 - Vanilla JavaScript + a small bit of jQuery (`assets/js/main.js`)
 - Font Awesome 6 and Google Fonts (Roboto), loaded via CDN with Subresource Integrity
 
-## Project Structure
+## Project structure
 
 ```
 .
@@ -37,9 +37,9 @@ Live demo: https://mfahadiqbalofcl.github.io/Digital-Business-Card/
 └── README.md
 ```
 
-## Running Locally
+## Running locally
 
-No build tooling is required — it's a static site. Clone and serve the folder:
+No build tooling is required. It's a static site. Clone and serve the folder:
 
 ```bash
 git clone https://github.com/mfahadiqbalofcl/Digital-Business-Card.git
@@ -57,9 +57,9 @@ If you edit `assets/css/sass/main.scss`, recompile it with any SASS toolchain, e
 sass assets/css/sass/main.scss assets/css/sass/main.css
 ```
 
-## Customizing It For Yourself
+## Customizing it for yourself
 
-1. Edit `index.html` — name, headline, location, bio, and social URLs.
+1. Edit `index.html`: name, headline, location, bio, and social URLs.
 2. Replace `assets/images/` with your own photo and update the `.avatar` background in the SCSS.
 3. Regenerate `assets/docs/vcard.vcf` with your own contact details (any online vCard generator works).
 4. Update the favicons and the Open Graph `og:image`.
